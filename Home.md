@@ -1,0 +1,2 @@
+#  pickle (Python)
+In the computer programming language Python, pickle is the standard mechanism for object serialization; In computer science, in the context of data storage, serialization is the process of translating data structures or object state into a format that can be stored (for example, in a file or memory buffer, or transmitted across a network connection link) and reconstructed later in the same or another computer environment
